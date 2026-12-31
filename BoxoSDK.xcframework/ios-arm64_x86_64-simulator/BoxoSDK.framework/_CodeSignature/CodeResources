@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		7C5SjuPdfju6Dl3bLGTzy+nnoQM=
+		gZYa7hYNHLea0pra+X9sf0FNWN4=
 		</data>
 		<key>FloatingActionButtonsView.nib</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		aCCITl0IsHCrF1zXEjFirXhpBuM=
+		crogItDucdc1sfWIBEZsGDd0ZrU=
 		</data>
 		<key>LoadingIndicatorView.nib</key>
 		<data>
@@ -98,43 +98,43 @@
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		YmAw/EJNOkG7db9byqio6hPseGA=
+		/EL4zLhcjPrjhmjQsZILojUPwMY=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		fcHKjp9ujVtM5vg68qj92mOfBUY=
+		DGNE30Na9HQCp4bjkYcqqbsLExc=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		945sUxwdDBk9TCuEGyZORbnPudA=
+		d2/aLqrTDmqIDXlV1nbb4S3Wj7Q=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fcHKjp9ujVtM5vg68qj92mOfBUY=
+		DGNE30Na9HQCp4bjkYcqqbsLExc=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zBJALHKOk3jk/oQfKYz4zAEnkSQ=
+		l2bsfMo6fNRWmK/a/+Ny/BDYYYg=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		YmAw/EJNOkG7db9byqio6hPseGA=
+		/EL4zLhcjPrjhmjQsZILojUPwMY=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		kdn9iYCaEAX1/K1rG2jojgkK3oc=
+		B8QGnEX0j2RzwqphrNXCfgbESh4=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		yxWVAyMiGW8taAHs0SSHRIRmcHY=
+		z/DYgTdx9lBwoX5nqQv1BzisbTk=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		kdn9iYCaEAX1/K1rG2jojgkK3oc=
+		B8QGnEX0j2RzwqphrNXCfgbESh4=
 		</data>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zveDu2CveiFsDz92B8F+tJp2aqQ=
+		uhuYoMGbcjOaWVmw5A6hN94ENnU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -151,7 +151,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d9y7nZZVXOJCmusk5MBeb3q8uYzhS0mi3DJ3bAYd3nQ=
+			aznQzeNR6M3iaYL5vUa6QkE3eKngs0v8Ax0q3czF/zw=
 			</data>
 		</dict>
 		<key>FloatingActionButtonsView.nib</key>
@@ -305,70 +305,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bJUUiArCvD+3CxGchoa/6GBprIAzuAnf7MWTo13Uy0s=
+			3pDvi8h2QWxKfvrxp6msn9AripTFtE2KQqZjyOWbyMI=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vsSfjAPM/y4Jk7JMCWWmPBxxbFqmu7MQTLdLIh3YKhI=
+			/syxVBjOjfxfcun5aWOur+ZI2WWSttoCHih7Zh46P3I=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			MK/LuVcujzL24s9Bg8ep3DU8tzKhLDI5szOFetbHqFE=
+			ZMIvotcJCaK1qjqvDXRT0qpXpJvZVtZPYT2/2pof5u0=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vsSfjAPM/y4Jk7JMCWWmPBxxbFqmu7MQTLdLIh3YKhI=
+			/syxVBjOjfxfcun5aWOur+ZI2WWSttoCHih7Zh46P3I=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WmHrVw9AzTtkHjsVvA+uo+PLLXhvSXprkM2r7+xqT+E=
+			B7wYw14l/qvS/RS5U3ftvjk2Uv6Jft3XSxf8Hz1iRTM=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bJUUiArCvD+3CxGchoa/6GBprIAzuAnf7MWTo13Uy0s=
+			3pDvi8h2QWxKfvrxp6msn9AripTFtE2KQqZjyOWbyMI=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FNKiLcG6GIQf7o45G1tJRkK4ClVxVCwRCKS/rqcJPL4=
+			ksWSeRZabSMHVVIRukjb80BtyGxFqo5JjNrhnN/1F2E=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/Iy2nWsmCgeFV8r7xki7TiDv85MQXlmpC2GNrcwISU8=
+			rE+36PcCcJL+27GIswCWsoGPbecYxU2EpcoOsmJ/lk4=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FNKiLcG6GIQf7o45G1tJRkK4ClVxVCwRCKS/rqcJPL4=
+			ksWSeRZabSMHVVIRukjb80BtyGxFqo5JjNrhnN/1F2E=
 			</data>
 		</dict>
 		<key>Modules/BoxoSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qSzZ4zzk0e5z9hPbe2Zzx0wKSAodvMUCjud+8iIcOsQ=
+			soti/CcqqP3J0ULipU0fYBgeVM5ViO22miyzJ/Fu6PU=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
